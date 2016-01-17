@@ -29,11 +29,25 @@ CloseableZooKeeper zookeeper = ...
 Try<Unit> result = zookeeper.deleteRecursively("/some-path")
 ```
 
-
-
-
 ### Get children to a path
+You can get hold of a stream containing the names of all children to a path using _getChildren_. 
+This will fail if the path does not exist or there's no connection to ZooKeeper.   
+```java
+CloseableZooKeeper zookeeper = ...
+Try<Stream<String>> children = zookeeper.getChildren("/some-path")
+```
 
 ### Get data for a path
-
+This provides the byte data for the node on the provided path.
+This will fail if the path does not exist or there's no connection to ZooKeeper.   
+```java
+CloseableZooKeeper zookeeper = ...
+Try<byte[]> data = zookeeper.getData("/some-path")
+```
 ### Verify existence of path
+Returns the existence of the provided path.  
+This will fail if there's no connection to ZooKeeper.   
+```java
+CloseableZooKeeper zookeeper = ...
+Try<Boolean> exists = zookeeper.exists("/some-path")
+```
