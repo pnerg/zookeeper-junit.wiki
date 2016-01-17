@@ -1,0 +1,3 @@
+This project builds heavily on both _Lambda_ operations as well as a more functional programming paradigm.  
+Some of the types such as _Option_,_Try_ and _Future_ may seem a bit confusing at first.  
+Refer to the project [java-scala-util](https://github.com/pnerg/java-scala-util) for details and examples on how to work with features such as [Option](https://github.com/pnerg/java-scala-util/wiki/Option)/[Try](https://github.com/pnerg/java-scala-util/wiki/Try)/[Future](https://github.com/pnerg/java-scala-util/wiki/Future)
