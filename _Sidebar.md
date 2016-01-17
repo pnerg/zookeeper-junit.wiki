@@ -7,4 +7,5 @@
   * [The Instance](Instance)
   * [The Connection](Connection)  
   * [Assert Extensions](Asserts)
+  * [Code Examples](Examples)
 * [References](References)
