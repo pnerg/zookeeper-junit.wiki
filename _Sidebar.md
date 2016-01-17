@@ -4,4 +4,5 @@
 * [JavaDoc (Latest)](http://www.javadoc.io/doc/org.dmonix.junit/zookeeper-junit)
 * [How to use](HowToUse)  
   * [The Factory](Factory)  
-  * [The Instance](Instance)  
+  * [The Instance](Instance)
+  * [The Connection](Connection)  
