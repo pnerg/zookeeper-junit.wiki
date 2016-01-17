@@ -6,4 +6,5 @@
   * [The Factory](Factory)  
   * [The Instance](Instance)
   * [The Connection](Connection)  
+  * [Assert Extensions](Asserts)
 * [References](References)
