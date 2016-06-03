@@ -1,6 +1,6 @@
 ## The Instance
 The _ZKInstance_ acts as a representation of a ZooKeeper server and its life-cycle.  
-It's used to start/stop/destroy and possible re-start a server.  
+It's used to start/stop/destroy and possibly re-start a server.  
 
 Many of the methods return types of a more functional nature (_Option_, _Try_, _Future_).  
 These types might look confusing at a first glance, have a peek at the [references](References) for further details on how to use these.
